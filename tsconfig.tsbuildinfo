@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/domain.test.ts","./src/main.tsx","./src/types.ts","./src/components/evidencemap.tsx","./src/components/ui.tsx","./src/lib/data.ts","./src/lib/evidence.ts","./src/lib/export.ts","./src/lib/floorplan.ts","./src/lib/i18n.ts","./src/lib/iap.ts","./src/lib/legal.ts","./src/lib/storage.ts","./src/lib/ui-zh.ts"],"version":"5.9.3"}

@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+
+# signing material must never be committed
+signing/
+*.p12
+*.p8
+*.mobileprovision
+*.base64
+
+# generated iOS artifacts
+ios/App/Pods/
+ios/App/App/public/
+ios/App/build/
+build/
+*.xcarchive
+*.ipa
+DerivedData/
+
+# packaged deliverables
+appstore/*.zip
